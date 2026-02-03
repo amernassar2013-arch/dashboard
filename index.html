@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> CRUD </title>
+<link rel="stylesheet" href="css.css">
+</head>
+<body> <div id="all-page">
+    <div class="head1">
+    <h1>CRUD</h1>
+    <h3>product management system</h3>
+</div>
+    <div class="input">
+        <input type="input"  placeholder="title" id="title">
+        <div class="price">
+            <input onkeyup="getTotal()" id="price"    type="number"  placeholder="price" >
+            <input onkeyup="getTotal()"id="taxes"     type="number"  placeholder="taxes">
+            <input onkeyup="getTotal()"id="ads"       type="number"  placeholder="ads"> 
+            <input onkeyup="getTotal()" id="discount" type="number"  placeholder="discount">
+            
+            <small  id="total">total:</small>
+        </div>
+        <input id="count" type="number" placeholder="counter" >
+        <input id="category" type="text" placeholder="category" >
+        <button class="create" id="create" >Create</button>
+
+    </div>
+    <div class="output">
+        <input onkeyup="searchData2(this.value)" type="search" placeholder="search" id="search">
+        <div class="typesearch" >
+            <button onclick="searchData(this.id)" id="searchByTitle">search by title</button>
+            <button onclick="searchData(this.id)" id="searchByCategory">search by category</button>
+        </div>
+        <div id="btndelete">
+        
+        </div>
+        <div class="table-warp">
+            <table>
+                <thead><tr>
+                    <th>ID</th>
+                    <th>TITLE</th>
+                    <TH>price</TH>
+                    <TH>TAXES</TH>
+                    <TH>ADS</TH>
+                    <TH>DISCOUNT</TH>
+                    <TH>TOTAL</TH>
+                    <TH>CATEGORY</TH>
+                    <TH>UPDATE</TH>
+                    <TH>DELETE</TH>
+                </tr></thead>
+                    <TBOdy id="tbody">
+           
+                    </TBOdy>
+
+            </table>
+
+        </div>
+    </div>
+<script src="ja.js"></script>
+
+</div>
+</body>
+</html>
